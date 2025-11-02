@@ -1,0 +1,4 @@
+*.log
+node modulus/
+.env
+*.temp
